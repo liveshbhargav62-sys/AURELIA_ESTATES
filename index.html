@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurelia Estates | Exceptional Living</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="#" class="logo">AURELIA<span>.</span></a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#properties">Properties</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="header-btn">Let's Talk ↗</a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">EXCLUSIVE PROPERTY COLLECTION</p>
+        <h1>Find Your Place<br>in the <em>Extraordinary.</em></h1>
+        <p class="hero-description">
+            Discover exceptional homes, remarkable architecture
+            and spaces designed around the way you want to live.
+        </p>
+        <a href="#properties" class="gold-btn">Explore Properties ↗</a>
+    </div>
+
+    <div class="hero-label">
+        <span>01 / 04</span>
+        <p>Exceptional homes. Exceptional living.</p>
+    </div>
+</section>
+
+<section class="stats">
+    <div><h2>250+</h2><p>Premium Properties</p></div>
+    <div><h2>18</h2><p>Locations</p></div>
+    <div><h2>98%</h2><p>Happy Clients</p></div>
+    <div><h2>12+</h2><p>Years of Experience</p></div>
+</section>
+
+<section class="properties" id="properties">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">CURATED FOR YOU</p>
+            <h2>Exceptional <em>Properties.</em></h2>
+        </div>
+        <p>Explore a collection of beautiful spaces<br>
+           selected for their character and quality.</p>
+    </div>
+
+    <div class="search-panel">
+        <div>
+            <label>LOCATION</label>
+            <select id="location">
+                <option value="All">All Locations</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Chandigarh">Chandigarh</option>
+                <option value="Goa">Goa</option>
+            </select>
+        </div>
+
+        <div>
+            <label>PROPERTY TYPE</label>
+            <select id="type">
+                <option value="All">All Types</option>
+                <option value="Villa">Villa</option>
+                <option value="Apartment">Apartment</option>
+                <option value="Penthouse">Penthouse</option>
+            </select>
+        </div>
+
+        <div>
+            <label>MAXIMUM BUDGET</label>
+            <select id="budget">
+                <option value="100">Any Budget</option>
+                <option value="2">Up to ₹2 Cr</option>
+                <option value="5">Up to ₹5 Cr</option>
+                <option value="10">Up to ₹10 Cr</option>
+            </select>
+        </div>
+
+        <button onclick="filterProperties()">Search ↗</button>
+    </div>
+
+    <div class="property-grid" id="property-list"></div>
+
+    <p class="demo-note">
+        All property listings, prices and locations on this demo website
+        are illustrative.
+    </p>
+</section>
+
+<section class="about" id="about">
+    <div class="about-image"></div>
+
+    <div class="about-content">
+        <p class="eyebrow">THE AURELIA DIFFERENCE</p>
+        <h2>More Than A Home.<br><em>A Way Of Living.</em></h2>
+        <p>
+            We believe finding a home is about finding a feeling.
+            Our curated collection celebrates beautiful architecture,
+            thoughtful spaces and extraordinary experiences.
+        </p>
+        <a href="#contact" class="dark-btn">Discover Our Story ↗</a>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <p class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</p>
+    <h2>Let's Find Your <em>Dream Home.</em></h2>
+    <p>Tell us what you're looking for. Our team is ready to help.</p>
+
+    <form id="contact-form">
+        <input type="text" id="client-name"
+               placeholder="Your Full Name" required>
+
+        <input type="email" id="client-email"
+               placeholder="Your Email Address" required>
+
+        <select id="interest" required>
+            <option value="">Interested In</option>
+            <option>Buying a Property</option>
+            <option>Selling a Property</option>
+            <option>Property Consultation</option>
+        </select>
+
+        <textarea id="message"
+                  placeholder="Tell us about your dream property..."
+                  required></textarea>
+
+        <button type="submit">Send Enquiry ↗</button>
+    </form>
+
+    <p id="form-message"></p>
+</section>
+
+<footer>
+    <a href="#" class="logo">AURELIA<span>.</span></a>
+    <p>Exceptional Homes. Exceptional Living.</p>
+    <p>© 2026 Aurelia Estates. Concept Website.</p>
+</footer>
+
+<div class="modal" id="property-modal">
+    <div class="modal-content">
+        <button class="modal-close" onclick="closeModal()">×</button>
+        <img id="modal-image" src="" alt="Property">
+        <p class="eyebrow">PROPERTY DETAILS</p>
+        <h2 id="modal-title"></h2>
+        <p id="modal-location"></p>
+        <h3 id="modal-price"></h3>
+        <p id="modal-description"></p>
+        <a href="#contact" onclick="closeModal()" class="gold-btn">
+            Enquire Now ↗
+        </a>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
